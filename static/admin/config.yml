@@ -1,0 +1,83 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Fotky sa nahrávajú sem. V produkcii premenuj na images/lot-0X/1.jpg (viď SPEC §6).
+media_folder: "images"
+public_folder: "/images"
+
+# UI je slovenské
+locale: "sk"
+
+collections:
+  - name: "kolekcia"
+    label: "Kolekcia"
+    label_singular: "Kus"
+    # Jeden súbor so zoznamom kusov = presne to, čo číta web (data/items.json)
+    files:
+      - name: "items"
+        label: "Kusy (items.json)"
+        file: "data/items.json"
+        description: "Každý riadok = jeden kus. Poradie hore = poradie na stránke."
+        fields:
+          - name: "items"
+            label: "Kusy"
+            label_singular: "Kus"
+            widget: "list"
+            summary: "LOT {{fields.lot}} — {{fields.name}}"
+            fields:
+              - { name: "lot", label: "LOT (číslo)", widget: "string", hint: "Napr. 07" }
+              - { name: "slug", label: "Slug do URL", widget: "string", hint: "malé písmená a pomlčky, napr. baggy-jeans" }
+              - { name: "name", label: "Názov", widget: "string" }
+              - name: "category"
+                label: "Kategória"
+                widget: "select"
+                options: ["denim", "potlac", "obuv"]
+              - name: "type"
+                label: "Typ (určuje miery)"
+                widget: "select"
+                options:
+                  - { label: "Spodok (nohavice)", value: "bottom" }
+                  - { label: "Vrch (tričko / mikina)", value: "top" }
+                  - { label: "Obuv (tenisky)", value: "shoes" }
+              - name: "status"
+                label: "Stav"
+                widget: "select"
+                options:
+                  - { label: "Hotový kus (jeden)", value: "available" }
+                  - { label: "Na objednávku (príklad práce)", value: "made_to_order" }
+              - { name: "price", label: "Cena (€)", widget: "number", value_type: "int", min: 0 }
+              - { name: "priceFrom", label: "Cena je „od“ (orientačná)", widget: "boolean", default: false }
+              - { name: "description", label: "Popis", widget: "text" }
+              - name: "photos"
+                label: "Fotky"
+                widget: "list"
+                field: { name: "photo", label: "Fotka", widget: "image" }
+              - { name: "material", label: "Materiál", widget: "string", required: false }
+              # --- MIERY (vyplň podľa typu; obuv nechaj prázdne) ---
+              - name: "measurements"
+                label: "Miery (cm) — spodok / vrch"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - { name: "pas", label: "Pás (spodok)", widget: "number", required: false, value_type: "int" }
+                  - { name: "boky", label: "Boky (spodok)", widget: "number", required: false, value_type: "int" }
+                  - { name: "sed", label: "Sed (spodok)", widget: "number", required: false, value_type: "int" }
+                  - { name: "vnutorna_dlzka", label: "Vnútorná dĺžka (spodok)", widget: "number", required: false, value_type: "int" }
+                  - { name: "sirka_nohavice", label: "Šírka nohavice (spodok)", widget: "number", required: false, value_type: "int" }
+                  - { name: "hrudnik", label: "Hrudník (vrch)", widget: "number", required: false, value_type: "int" }
+                  - { name: "dlzka", label: "Dĺžka (vrch)", widget: "number", required: false, value_type: "int" }
+                  - { name: "ramena", label: "Ramená (vrch)", widget: "number", required: false, value_type: "int" }
+                  - { name: "rukav", label: "Rukáv (vrch)", widget: "number", required: false, value_type: "int" }
+              # --- MOŽNOSTI (len obuv / na objednávku) ---
+              - name: "options"
+                label: "Možnosti (obuv / na objednávku)"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - { name: "zaklad", label: "Základ", widget: "string", required: false }
+                  - { name: "motiv", label: "Motív", widget: "string", required: false }
+                  - { name: "termin", label: "Termín", widget: "string", required: false }
+              - { name: "sold", label: "Predané (do archívu)", widget: "boolean", default: false }

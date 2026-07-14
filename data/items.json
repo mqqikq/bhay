@@ -1,0 +1,136 @@
+[
+  {
+    "lot": "01",
+    "slug": "baggy-jeans",
+    "name": "Baggy Jeans",
+    "category": "denim",
+    "type": "bottom",
+    "status": "available",
+    "price": 120,
+    "priceFrom": false,
+    "description": "Vysoký sed, široká nohavica, ručne prešitý pás a lem. Bez streču. Hotový kus — fotky sú toho kusu.",
+    "photos": [
+      "images/lot-01/1.jpg",
+      "images/lot-01/2.jpg",
+      "images/lot-01/3.jpg"
+    ],
+    "measurements": {
+      "pas": 82,
+      "boky": 108,
+      "sed": 31,
+      "vnutorna_dlzka": 78,
+      "sirka_nohavice": 26
+    },
+    "material": "100 % bavlna",
+    "sold": false
+  },
+  {
+    "lot": "02",
+    "slug": "movalova",
+    "name": "Movalova",
+    "category": "denim",
+    "type": "top",
+    "status": "available",
+    "price": 150,
+    "priceFrom": false,
+    "description": "Rozpáraná a nanovo zošitá bunda. Upravený strih, ručne dokončené švy. Jeden kus.",
+    "photos": [
+      "images/lot-02/1.jpg"
+    ],
+    "measurements": {
+      "hrudnik": 118,
+      "dlzka": 68,
+      "ramena": 50,
+      "rukav": 60
+    },
+    "material": "100 % bavlna",
+    "sold": false
+  },
+  {
+    "lot": "05",
+    "slug": "custom-tenisky",
+    "name": "Custom Tenisky",
+    "category": "obuv",
+    "type": "shoes",
+    "status": "made_to_order",
+    "price": 210,
+    "priceFrom": true,
+    "description": "Ručná robspis na tvojej páre. Motív dohodneme v správe. Základ dodáš ty, alebo vyberieme spolu.",
+    "photos": [
+      "images/lot-05/1.jpg"
+    ],
+    "options": {
+      "zaklad": "Tvoja pára alebo môj základ",
+      "motiv": "Podľa dohody v správe",
+      "termin": "2–3 týždne"
+    },
+    "material": "Akryl na kožu / textil",
+    "sold": false
+  },
+  {
+    "lot": "03",
+    "slug": "printed-long",
+    "name": "Printed Long",
+    "category": "potlac",
+    "type": "top",
+    "status": "made_to_order",
+    "price": 75,
+    "priceFrom": true,
+    "description": "Potlač robím na tvoj kus alebo na môj základ. Mám viac základov — napíš svoje miery a vyberieme.",
+    "photos": [
+      "images/lot-03/1.jpg"
+    ],
+    "measurements": {
+      "hrudnik": 116,
+      "dlzka": 72,
+      "ramena": 52,
+      "rukav": 62
+    },
+    "material": "Bavlna 200 g",
+    "sold": false
+  },
+  {
+    "lot": "04",
+    "slug": "boxy-overshirt",
+    "name": "Boxy Overshirt",
+    "category": "potlac",
+    "type": "top",
+    "status": "available",
+    "price": 115,
+    "priceFrom": false,
+    "description": "Voľný boxy strih, spevnený golier a lem. Ručne dokončené. Jeden kus na fotke.",
+    "photos": [
+      "images/lot-04/1.jpg"
+    ],
+    "measurements": {
+      "hrudnik": 124,
+      "dlzka": 74,
+      "ramena": 56,
+      "rukav": 24
+    },
+    "material": "100 % bavlna",
+    "sold": false
+  },
+  {
+    "lot": "06",
+    "slug": "crop-shirt",
+    "name": "Crop Shirt",
+    "category": "potlac",
+    "type": "top",
+    "status": "available",
+    "price": 45,
+    "priceFrom": false,
+    "description": "Skrátený strih, ručná potlač. Kus, ktorý druhý nie je. Fotky sú toho kusu.",
+    "photos": [
+      "images/lot-06/1.jpg"
+    ],
+    "measurements": {
+      "hrudnik": 104,
+      "dlzka": 52,
+      "ramena": 46,
+      "rukav": 20
+    },
+    "material": "100 % bavlna",
+    "sold": false
+  }
+]

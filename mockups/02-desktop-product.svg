@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 2540" width="1440" height="2540" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+  <style>
+    .h  { font-weight:800; letter-spacing:-2px; }
+    .m  { font-family:Courier New,monospace; }
+    .g  { font-family:Courier New,monospace; fill:#9A9A9A; }
+    .t  { fill:#2A2A2A; font-size:18px; }
+  </style>
+  <clipPath id="main"><rect x="80" y="240" width="740" height="925"/></clipPath>
+  <clipPath id="t1"><rect x="80" y="1185" width="176" height="220"/></clipPath>
+  <clipPath id="t2"><rect x="268" y="1185" width="176" height="220"/></clipPath>
+  <clipPath id="t3"><rect x="456" y="1185" width="176" height="220"/></clipPath>
+  <clipPath id="r1"><rect x="80" y="1620" width="405" height="440"/></clipPath>
+  <clipPath id="r2"><rect x="517" y="1620" width="405" height="440"/></clipPath>
+  <clipPath id="r3"><rect x="954" y="1620" width="405" height="440"/></clipPath>
+  <clipPath id="foot"><rect x="0" y="2140" width="1440" height="400"/></clipPath>
+</defs>
+
+<rect width="1440" height="2540" fill="#FFFFFF"/>
+
+<!-- hlavička -->
+<rect x="80" y="46" width="30" height="2" fill="#000"/>
+<rect x="80" y="55" width="30" height="2" fill="#000"/>
+<rect x="80" y="64" width="20" height="2" fill="#000"/>
+<text class="m" x="124" y="65" font-size="13" letter-spacing="2">MENU</text>
+<text class="h" x="720" y="76" font-size="46" letter-spacing="12" text-anchor="middle">BHaY</text>
+<text class="m" x="1360" y="65" font-size="13" letter-spacing="2" text-anchor="end">INSTAGRAM ↗</text>
+
+<rect x="0" y="130" width="1440" height="48" fill="#000"/>
+<text class="m" x="20" y="162" font-size="14" letter-spacing="6" fill="#FFF">JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDEN</text>
+
+<!-- ===== GALÉRIA ===== -->
+<g clip-path="url(#main)">
+  <rect x="80" y="240" width="740" height="925" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="80" y="240" width="740" height="925" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="80" y="240" width="196" height="34" fill="#000"/>
+  <text class="m" x="94" y="263" font-size="12" letter-spacing="2" fill="#FFF">POSLEDNÝ KUS</text>
+</g>
+
+<g clip-path="url(#t1)"><rect x="80" y="1185" width="176" height="220" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="80" y="1185" width="176" height="220" preserveAspectRatio="xMidYMid slice"/></g>
+<rect x="80" y="1185" width="176" height="220" fill="none" stroke="#000" stroke-width="3"/>
+<g clip-path="url(#t2)"><rect x="268" y="1185" width="176" height="220" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%202.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%202.jpg" x="268" y="1185" width="176" height="220" preserveAspectRatio="xMidYMid slice"/></g>
+<g clip-path="url(#t3)"><rect x="456" y="1185" width="176" height="220" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%203.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%203.jpg" x="456" y="1185" width="176" height="220" preserveAspectRatio="xMidYMid slice"/></g>
+
+<!-- ===== INFO (drží sa pri scrollovaní) ===== -->
+<text class="g" x="880" y="262" font-size="13" letter-spacing="3">KOLEKCIA / DENIM</text>
+
+<text class="h" x="880" y="340" font-size="60">BAGGY</text>
+<text class="h" x="880" y="404" font-size="60">JEANS</text>
+
+<text class="m" x="880" y="460" font-size="14" letter-spacing="3" fill="#9A9A9A">LOT 01</text>
+<text class="h" x="1360" y="466" font-size="42" text-anchor="end">120 €</text>
+
+<line x1="880" y1="500" x2="1360" y2="500" stroke="#000"/>
+
+<text class="t" x="880" y="546">Vysoký sed, široká nohavica, ručne</text>
+<text class="t" x="880" y="574">prešitý pás a lem. Bez streču.</text>
+<text class="t" x="880" y="602">Hotový kus — fotky sú toho kusu.</text>
+
+<rect x="880" y="646" width="480" height="70" fill="#000"/>
+<text class="m" x="1120" y="689" font-size="14" letter-spacing="3" fill="#FFF" text-anchor="middle">CHCEM TENTO KUS ↗</text>
+<text class="g" x="1120" y="742" font-size="12" letter-spacing="2" text-anchor="middle">NAPÍŠEŠ NA INSTAGRAM · ODPOVEĎ DO 24 H</text>
+
+<!-- miery -->
+<text class="g" x="880" y="820" font-size="13" letter-spacing="3">MIERY TOHTO KUSU (CM)</text>
+<line x1="880" y1="838" x2="1360" y2="838" stroke="#000"/>
+
+<text class="m" x="880" y="878" font-size="15">PÁS</text><text class="m" x="1360" y="878" font-size="15" text-anchor="end">82</text>
+<line x1="880" y1="896" x2="1360" y2="896" stroke="#EEE"/>
+<text class="m" x="880" y="932" font-size="15">BOKY</text><text class="m" x="1360" y="932" font-size="15" text-anchor="end">108</text>
+<line x1="880" y1="950" x2="1360" y2="950" stroke="#EEE"/>
+<text class="m" x="880" y="986" font-size="15">SED</text><text class="m" x="1360" y="986" font-size="15" text-anchor="end">31</text>
+<line x1="880" y1="1004" x2="1360" y2="1004" stroke="#EEE"/>
+<text class="m" x="880" y="1040" font-size="15">VNÚTORNÁ DĹŽKA</text><text class="m" x="1360" y="1040" font-size="15" text-anchor="end">78</text>
+<line x1="880" y1="1058" x2="1360" y2="1058" stroke="#EEE"/>
+<text class="m" x="880" y="1094" font-size="15">ŠÍRKA NOHAVICE</text><text class="m" x="1360" y="1094" font-size="15" text-anchor="end">26</text>
+<line x1="880" y1="1112" x2="1360" y2="1112" stroke="#EEE"/>
+<text class="m" x="880" y="1148" font-size="15">MATERIÁL</text><text class="m" x="1360" y="1148" font-size="15" text-anchor="end">100 % BAVLNA</text>
+<line x1="880" y1="1166" x2="1360" y2="1166" stroke="#EEE"/>
+
+<text class="m" x="880" y="1224" font-size="14" letter-spacing="2">AKO MERAŤ ↗</text>
+<text class="g" x="880" y="1252" font-size="13">Porovnaj s kusom, ktorý ti sedí.</text>
+
+<!-- ===== ĎALŠIE KUSY ===== -->
+<line x1="80" y1="1490" x2="1360" y2="1490" stroke="#000"/>
+<text class="h" x="80" y="1560" font-size="30">ĎALŠIE KUSY</text>
+<text class="g" x="1360" y="1560" font-size="13" letter-spacing="2" text-anchor="end">CELÁ KOLEKCIA ↗</text>
+
+<g clip-path="url(#r1)"><rect x="80" y="1620" width="405" height="440" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" x="80" y="1620" width="405" height="440" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="80" y="1620" width="176" height="32" fill="#000"/>
+  <text class="m" x="92" y="1642" font-size="12" letter-spacing="2" fill="#FFF">POSLEDNÝ KUS</text></g>
+<text class="g" x="80" y="2094" font-size="13" letter-spacing="2">LOT 02</text>
+<text class="h" x="80" y="2126" font-size="26">MOVALOVA</text>
+<text class="m" x="485" y="2126" font-size="20" text-anchor="end">150 €</text>
+
+<g clip-path="url(#r2)"><rect x="517" y="1620" width="405" height="440" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Custom%20printe%20long%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Custom%20printe%20long%201.jpg" x="517" y="1620" width="405" height="440" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="517" y="1620" width="196" height="32" fill="#000"/>
+  <text class="m" x="529" y="1642" font-size="12" letter-spacing="2" fill="#FFF">NA OBJEDNÁVKU</text></g>
+<text class="g" x="517" y="2094" font-size="13" letter-spacing="2">LOT 03</text>
+<text class="h" x="517" y="2126" font-size="26">PRINTED LONG</text>
+<text class="m" x="922" y="2126" font-size="20" text-anchor="end">od 75 €</text>
+
+<g clip-path="url(#r3)"><rect x="954" y="1620" width="405" height="440" fill="#EDEDED"/>
+  <image href="https://capable-platypus-687cff.netlify.app/images/Custom%20T-shirts%202.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Custom%20T-shirts%202.jpg" x="954" y="1620" width="405" height="440" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="954" y="1620" width="176" height="32" fill="#000"/>
+  <text class="m" x="966" y="1642" font-size="12" letter-spacing="2" fill="#FFF">POSLEDNÝ KUS</text></g>
+<text class="g" x="954" y="2094" font-size="13" letter-spacing="2">LOT 06</text>
+<text class="h" x="954" y="2126" font-size="26">CROP SHIRT</text>
+<text class="m" x="1359" y="2126" font-size="20" text-anchor="end">45 €</text>
+
+<!-- ===== FOOTER ===== -->
+<g clip-path="url(#foot)">
+  <rect x="0" y="2140" width="1440" height="400" fill="#000"/>
+  <text class="h" x="80" y="2270" font-size="80" fill="#FFF">NAPÍŠ MI.</text>
+  <text class="m" x="80" y="2314" font-size="15" letter-spacing="2" fill="#8A8A8A">ODPOVEDÁM DO 24 HODÍN.</text>
+  <rect x="80" y="2350" width="300" height="64" fill="#FFF"/>
+  <text class="m" x="230" y="2389" font-size="14" letter-spacing="3" text-anchor="middle">INSTAGRAM ↗</text>
+
+  <text class="m" x="1360" y="2230" font-size="14" letter-spacing="2" fill="#FFF" text-anchor="end">KOLEKCIA</text>
+  <text class="m" x="1360" y="2264" font-size="14" letter-spacing="2" fill="#FFF" text-anchor="end">AKO MERAŤ</text>
+  <text class="m" x="1360" y="2298" font-size="14" letter-spacing="2" fill="#FFF" text-anchor="end">PRÍSTUPNOSŤ</text>
+  <text class="m" x="1360" y="2340" font-size="12" letter-spacing="2" fill="#666" text-anchor="end">© 2026 BHaY / SK</text>
+
+  <text class="h" x="720" y="2660" font-size="560" letter-spacing="20" text-anchor="middle"
+        fill="none" stroke="#FFF" stroke-width="3">BHaY</text>
+</g>
+</svg>

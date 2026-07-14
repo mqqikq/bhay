@@ -1,0 +1,3 @@
+# Admin (Decap CMS) na peknej adrese /admin
+/admin            /static/admin/index.html   200
+/admin/*          /static/admin/:splat       200

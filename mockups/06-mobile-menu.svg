@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 1010" width="940" height="1010" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+  <style>
+    .h  { font-weight:800; letter-spacing:-1px; }
+    .m  { font-family:'Courier New',monospace; }
+    .lb { font-family:'Courier New',monospace; fill:#9A9A9A; font-size:12px; letter-spacing:2px; }
+  </style>
+  <clipPath id="fr1"><rect x="0" y="0" width="390" height="880" rx="18"/></clipPath>
+  <clipPath id="fr2"><rect x="0" y="0" width="390" height="880" rx="18"/></clipPath>
+  <clipPath id="im1"><rect x="30" y="300" width="330" height="412"/></clipPath>
+  <clipPath id="im2"><rect x="30" y="300" width="330" height="412"/></clipPath>
+</defs>
+
+<rect width="940" height="1010" fill="#F5F5F5"/>
+
+<!-- ================= FRAME 1 — ČIERNY PANEL ================= -->
+<text class="lb" x="60" y="40">ČIERNY PANEL — 80 % ŠÍRKY, CEZ OBSAH</text>
+<g transform="translate(60,60)">
+  <rect x="0" y="0" width="390" height="880" rx="18" fill="#FFF" stroke="#E2E2E2"/>
+  <g clip-path="url(#fr1)">
+
+    <!-- OBSAH POD PANELOM -->
+    <text class="h" x="195" y="130" font-size="54" letter-spacing="8" text-anchor="middle" fill="#000">BHaY</text>
+    <rect x="0" y="160" width="390" height="34" fill="#000"/>
+    <text class="m" x="10" y="182" font-size="10" letter-spacing="3" fill="#FFF">JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDENKRÁT</text>
+    <line x1="24" y1="230" x2="366" y2="230" stroke="#000"/>
+    <g clip-path="url(#im1)"><rect x="30" y="300" width="330" height="412" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="30" y="300" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+
+    <!-- ZATIENENIE -->
+    <rect x="0" y="0" width="390" height="880" fill="#000" opacity="0.55"/>
+
+    <!-- PANEL -->
+    <rect x="0" y="0" width="312" height="880" fill="#000"/>
+
+    <!-- zavrieť -->
+    <g stroke="#FFF" stroke-width="2">
+      <line x1="24" y1="30" x2="42" y2="48"/>
+      <line x1="42" y1="30" x2="24" y2="48"/>
+    </g>
+
+    <!-- POLOŽKY -->
+    <text class="h" x="24" y="180" font-size="40" fill="#FFF">KOLEKCIA</text>
+    <text class="m" x="288" y="168" font-size="11" fill="#666" text-anchor="end">06</text>
+    <text class="m" x="24" y="208" font-size="10" letter-spacing="3" fill="#666">DENIM · POTLAČ · OBUV</text>
+
+    <text class="h" x="24" y="290" font-size="40" fill="#FFF">ZNAČKA</text>
+    <text class="h" x="24" y="360" font-size="40" fill="#FFF">AKO OBJEDNAŤ</text>
+    <text class="h" x="24" y="430" font-size="40" fill="#FFF">KONTAKT</text>
+
+    <line x1="24" y1="770" x2="288" y2="770" stroke="#333"/>
+    <text class="m" x="24" y="806" font-size="12" letter-spacing="2" fill="#FFF">INSTAGRAM ↗</text>
+    <text class="m" x="24" y="836" font-size="10" letter-spacing="2" fill="#666">HAND FINISHED / SK</text>
+  </g>
+</g>
+
+<!-- ================= FRAME 2 — BIELY PANEL ================= -->
+<text class="lb" x="510" y="40">BIELY PANEL — ALTERNATÍVA</text>
+<g transform="translate(510,60)">
+  <rect x="0" y="0" width="390" height="880" rx="18" fill="#FFF" stroke="#E2E2E2"/>
+  <g clip-path="url(#fr2)">
+
+    <text class="h" x="195" y="130" font-size="54" letter-spacing="8" text-anchor="middle" fill="#000">BHaY</text>
+    <rect x="0" y="160" width="390" height="34" fill="#000"/>
+    <line x1="24" y1="230" x2="366" y2="230" stroke="#000"/>
+    <g clip-path="url(#im2)"><rect x="30" y="300" width="330" height="412" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="30" y="300" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+
+    <rect x="0" y="0" width="390" height="880" fill="#000" opacity="0.35"/>
+
+    <rect x="0" y="0" width="312" height="880" fill="#FFF"/>
+    <line x1="312" y1="0" x2="312" y2="880" stroke="#000"/>
+
+    <g stroke="#000" stroke-width="2">
+      <line x1="24" y1="30" x2="42" y2="48"/>
+      <line x1="42" y1="30" x2="24" y2="48"/>
+    </g>
+
+    <text class="h" x="24" y="180" font-size="40" fill="#000">KOLEKCIA</text>
+    <text class="m" x="288" y="168" font-size="11" fill="#9A9A9A" text-anchor="end">06</text>
+    <text class="m" x="24" y="208" font-size="10" letter-spacing="3" fill="#9A9A9A">DENIM · POTLAČ · OBUV</text>
+
+    <text class="h" x="24" y="290" font-size="40" fill="#000">ZNAČKA</text>
+    <text class="h" x="24" y="360" font-size="40" fill="#000">AKO OBJEDNAŤ</text>
+    <text class="h" x="24" y="430" font-size="40" fill="#000">KONTAKT</text>
+
+    <line x1="24" y1="770" x2="288" y2="770" stroke="#DDD"/>
+    <text class="m" x="24" y="806" font-size="12" letter-spacing="2" fill="#000">INSTAGRAM ↗</text>
+    <text class="m" x="24" y="836" font-size="10" letter-spacing="2" fill="#9A9A9A">HAND FINISHED / SK</text>
+  </g>
+</g>
+
+<text class="lb" x="60" y="985">PANEL 312 PX (80 %) · OSTATOK OBSAHU ZATIENENÝ, KLIK ZAVRIE MENU</text>
+</svg>

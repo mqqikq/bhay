@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1410 1060" width="1410" height="1060" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+  <style>
+    .h  { font-weight:800; letter-spacing:-1px; fill:#000; }
+    .m  { font-family:'Courier New',monospace; fill:#000; }
+    .g  { font-family:'Courier New',monospace; fill:#9A9A9A; }
+    .lb { font-family:'Courier New',monospace; fill:#9A9A9A; font-size:12px; letter-spacing:2px; }
+  </style>
+  <clipPath id="ia"><rect x="30" y="300" width="330" height="412"/></clipPath>
+  <clipPath id="ib"><rect x="30" y="300" width="330" height="412"/></clipPath>
+  <clipPath id="ic"><rect x="30" y="300" width="330" height="412"/></clipPath>
+  <clipPath id="ja"><rect x="30" y="782" width="330" height="90"/></clipPath>
+  <clipPath id="frame"><rect x="0" y="0" width="390" height="880" rx="18"/></clipPath>
+</defs>
+
+<rect width="1410" height="1060" fill="#F5F5F5"/>
+
+<!-- ============ FRAME A ============ -->
+<text class="lb" x="60" y="40">A — TENKÝ KAPITÁLKOVÝ SLOGAN</text>
+<g transform="translate(60,60)">
+  <rect x="0" y="0" width="390" height="880" rx="18" fill="#FFF" stroke="#E2E2E2"/>
+  <g clip-path="url(#frame)">
+    <!-- bar -->
+    <rect x="24" y="30" width="20" height="2" fill="#000"/>
+    <rect x="24" y="37" width="20" height="2" fill="#000"/>
+    <rect x="24" y="44" width="13" height="2" fill="#000"/>
+    <text class="m" x="366" y="43" font-size="9" letter-spacing="1.5" text-anchor="end">IG ↗</text>
+
+    <!-- LOGO BLOCK -->
+    <text class="h" x="195" y="130" font-size="54" letter-spacing="8" text-anchor="middle">BHaY</text>
+
+    <!-- SLOGAN: tenký kapitálkový -->
+    <text class="m" x="195" y="172" font-size="10" letter-spacing="6" text-anchor="middle">JEDEN KUS · JEDENKRÁT</text>
+
+    <line x1="24" y1="220" x2="366" y2="220" stroke="#000"/>
+    <text class="m" x="24" y="248" font-size="9" letter-spacing="2">JAR 2026</text>
+    <text class="g" x="366" y="248" font-size="9" letter-spacing="2" text-anchor="end">6 KUSOV</text>
+
+    <g clip-path="url(#ia)"><rect x="30" y="300" width="330" height="412" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="30" y="300" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+    <text class="g" x="30" y="738" font-size="9" letter-spacing="2">LOT 01</text>
+    <text class="h" x="30" y="762" font-size="17" letter-spacing="0">BAGGY JEANS</text>
+    <text class="m" x="360" y="762" font-size="13" text-anchor="end">120 €</text>
+
+    <g clip-path="url(#ja)"><rect x="30" y="782" width="330" height="90" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" x="30" y="782" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+  </g>
+</g>
+
+<!-- ============ FRAME B ============ -->
+<text class="lb" x="510" y="40">B — VEĽKÝ OBRYSOVÝ SLOGAN</text>
+<g transform="translate(510,60)">
+  <rect x="0" y="0" width="390" height="880" rx="18" fill="#FFF" stroke="#E2E2E2"/>
+  <g clip-path="url(#frame)">
+    <rect x="24" y="30" width="20" height="2" fill="#000"/>
+    <rect x="24" y="37" width="20" height="2" fill="#000"/>
+    <rect x="24" y="44" width="13" height="2" fill="#000"/>
+    <text class="m" x="366" y="43" font-size="9" letter-spacing="1.5" text-anchor="end">IG ↗</text>
+
+    <text class="h" x="195" y="120" font-size="54" letter-spacing="8" text-anchor="middle">BHaY</text>
+
+    <!-- SLOGAN: veľký obrysový -->
+    <text class="h" x="195" y="176" font-size="34" text-anchor="middle">JEDEN KUS.</text>
+    <text x="195" y="214" font-size="34" font-weight="800" letter-spacing="-1" text-anchor="middle" fill="none" stroke="#000" stroke-width="1">JEDENKRÁT.</text>
+
+    <line x1="24" y1="252" x2="366" y2="252" stroke="#000"/>
+    <text class="m" x="24" y="280" font-size="9" letter-spacing="2">JAR 2026</text>
+    <text class="g" x="366" y="280" font-size="9" letter-spacing="2" text-anchor="end">6 KUSOV</text>
+
+    <g clip-path="url(#ib)"><rect x="30" y="300" width="330" height="412" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="30" y="300" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+    <text class="g" x="30" y="738" font-size="9" letter-spacing="2">LOT 01</text>
+    <text class="h" x="30" y="762" font-size="17" letter-spacing="0">BAGGY JEANS</text>
+    <text class="m" x="360" y="762" font-size="13" text-anchor="end">120 €</text>
+
+    <g clip-path="url(#ja)"><rect x="30" y="782" width="330" height="90" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" x="30" y="782" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+  </g>
+</g>
+
+<!-- ============ FRAME C ============ -->
+<text class="lb" x="960" y="40">C — BEŽIACI PÁS POD LOGOM</text>
+<g transform="translate(960,60)">
+  <rect x="0" y="0" width="390" height="880" rx="18" fill="#FFF" stroke="#E2E2E2"/>
+  <g clip-path="url(#frame)">
+    <rect x="24" y="30" width="20" height="2" fill="#000"/>
+    <rect x="24" y="37" width="20" height="2" fill="#000"/>
+    <rect x="24" y="44" width="13" height="2" fill="#000"/>
+    <text class="m" x="366" y="43" font-size="9" letter-spacing="1.5" text-anchor="end">IG ↗</text>
+
+    <text class="h" x="195" y="130" font-size="54" letter-spacing="8" text-anchor="middle">BHaY</text>
+
+    <!-- SLOGAN: bežiaci pás -->
+    <rect x="0" y="160" width="390" height="34" fill="#000"/>
+    <text class="m" x="10" y="182" font-size="10" letter-spacing="3" fill="#FFF">JEDEN KUS · JEDENKRÁT · JEDEN KUS · JEDENKRÁT · JEDEN</text>
+
+    <line x1="24" y1="230" x2="366" y2="230" stroke="#000"/>
+    <text class="m" x="24" y="258" font-size="9" letter-spacing="2">JAR 2026</text>
+    <text class="g" x="366" y="258" font-size="9" letter-spacing="2" text-anchor="end">6 KUSOV</text>
+
+    <g clip-path="url(#ic)"><rect x="30" y="300" width="330" height="412" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/Castom%20baggy%20jeans%201.jpg" x="30" y="300" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+    <text class="g" x="30" y="738" font-size="9" letter-spacing="2">LOT 01</text>
+    <text class="h" x="30" y="762" font-size="17" letter-spacing="0">BAGGY JEANS</text>
+    <text class="m" x="360" y="762" font-size="13" text-anchor="end">120 €</text>
+
+    <g clip-path="url(#ja)"><rect x="30" y="782" width="330" height="90" fill="#EDEDED"/>
+      <image href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" xlink:href="https://capable-platypus-687cff.netlify.app/images/movalova%20type%203.jpg" x="30" y="782" width="330" height="412" preserveAspectRatio="xMidYMid slice"/></g>
+  </g>
+</g>
+
+<text class="lb" x="60" y="1020">390 × 844 · biele pozadie · burger vľavo · logo v strede · prvý kus viditeľný bez scrollu</text>
+</svg>

@@ -1,0 +1,692 @@
+/* =========================================================
+   BHaY — dizajnový systém
+   Zdroj pravdy: mockups/*.svg
+   ========================================================= */
+
+/* ---------- 1. TOKENY ---------- */
+:root {
+  --white:  #FFFFFF;
+  --black:  #000000;
+  --grey:   #9A9A9A;
+  --grey-2: #BDBDBD;          /* neaktívny filter v makete */
+  --ph:     #EDEDED;          /* placeholder pod fotkou */
+  --line:   #000000;
+  --hair:   #EEEEEE;          /* tenká linka v tabuľke mier */
+
+  /* footer odtiene z maket */
+  --f-label: #666666;
+  --f-sub:   #8A8A8A;
+  --f-hair:  #2A2A2A;
+
+  --font-h: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-m: "IBM Plex Mono", "Courier New", monospace;
+
+  --maxw: 1440px;
+  --pad:  80px;               /* bočné polia na desktope */
+  --gap:  32px;
+
+  --header-h: 178px;          /* logo pás (0–130) + bežiaci pás (48) */
+}
+
+/* ---------- 2. RESET ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-h);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+ul { margin: 0; padding: 0; list-style: none; }
+
+/* ---------- 3. TYPOGRAFICKÉ TRIEDY ---------- */
+.h {                              /* ťažký grotesk */
+  font-family: var(--font-h);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+.mono {                           /* monospace, service */
+  font-family: var(--font-m);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.grey { color: var(--grey); }
+
+/* ---------- 4. LAYOUT ---------- */
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+:focus-visible { outline: 2px solid var(--black); outline-offset: 3px; }
+
+/* =========================================================
+   5. HLAVIČKA
+   ========================================================= */
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 130px;
+}
+.header__menu {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  justify-self: start;
+  font-family: var(--font-m);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.burger {
+  width: 30px; height: 22px;
+  display: inline-flex; flex-direction: column; justify-content: center; gap: 7px;
+}
+.burger span {
+  height: 2px; background: var(--black); display: block;
+}
+.burger span:nth-child(1) { width: 30px; }
+.burger span:nth-child(2) { width: 30px; }
+.burger span:nth-child(3) { width: 20px; }
+
+.header__logo {
+  justify-self: center;
+  font-weight: 800;
+  font-size: 46px;
+  letter-spacing: 12px;
+  line-height: 1;
+}
+.header__ig {
+  justify-self: end;
+  font-family: var(--font-m);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---------- bežiaci pás ---------- */
+.marquee {
+  background: var(--black);
+  color: var(--white);
+  height: 48px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.marquee__track {
+  display: inline-flex;
+  flex-shrink: 0;
+  min-width: 100%;
+  animation: marquee 70s linear infinite;
+}
+.marquee__track span {
+  font-family: var(--font-m);
+  font-size: 14px;
+  letter-spacing: 6px;
+  padding-right: 40px;
+  text-transform: uppercase;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* =========================================================
+   6. META RIADOK + FILTRE (domov)
+   ========================================================= */
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-m);
+  font-size: 15px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding-top: 122px;         /* 300 - 178 v makete */
+}
+.meta__slogan { color: var(--grey); }
+.meta__count  { color: var(--grey); }
+.meta-rule { border: 0; border-top: 1px solid var(--line); margin: 24px 0 0; }
+
+.filters {
+  display: flex;
+  align-items: baseline;
+  gap: 48px;
+  padding-top: 52px;
+  position: relative;
+}
+.filter {
+  font-family: var(--font-h);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+  color: var(--grey-2);
+  padding-bottom: 8px;
+  border-bottom: 3px solid transparent;
+}
+.filter[aria-pressed="true"] {
+  color: var(--black);
+  border-bottom-color: var(--black);
+}
+.filters__sort {
+  margin-left: auto;
+  align-self: center;
+  font-family: var(--font-m);
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: var(--grey);
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   7. MRIEŽKA / KARTA
+   ========================================================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 68px var(--gap);
+  padding-top: 58px;
+}
+.card { display: block; }
+.card__media {
+  position: relative;
+  aspect-ratio: 405 / 506;
+  background: var(--ph);
+  overflow: hidden;
+}
+.card__media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.badge {
+  position: absolute;
+  top: 0; left: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-m);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 9px 12px;
+}
+.card__foot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  row-gap: 6px;
+  margin-top: 34px;
+}
+.card__lot {
+  grid-column: 1 / -1;
+  font-family: var(--font-m);
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--grey);
+}
+.card__name {
+  font-family: var(--font-h);
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+.card__price {
+  font-family: var(--font-m);
+  font-size: 20px;
+  text-align: right;
+}
+/* predané */
+.card.is-sold .card__media img { filter: grayscale(1); opacity: .55; }
+.card.is-sold .badge { background: #444; }
+
+/* =========================================================
+   8. PÄTA (footer) — presná špecifikácia
+   Logo = inline SVG (nie text), orez robí SVG viewBox + slice.
+   Text a tlačidlo ležia POVEDOM obrysu — prekrytie je zámerné.
+   ========================================================= */
+.footer {
+  position: relative;
+  height: 400px;
+  background: #000;
+  overflow: hidden;
+  padding: 0 80px;
+  margin-top: 160px;
+}
+
+/* obrysové logo cez celú šírku, presahuje okraje (B a Y sa orezávajú) */
+.footer__logo {
+  position: absolute;
+  top: 25px;                 /* zdvihnuté tak, aby obrys prekrýval NAPÍŠ MI. */
+  left: 0;
+  width: 100%;
+  height: 620px;
+  z-index: 0;
+  pointer-events: none;
+}
+.footer__logo text {
+  font-family: var(--font-h);
+  stroke-width: 3px;
+}
+
+/* obsah nad logom — súradnice od ľavého horného rohu päty */
+.footer__content { position: relative; z-index: 2; }
+.footer__content > * { position: absolute; margin: 0; }
+
+.footer__h {
+  left: 0;
+  top: 70px;                 /* baseline ≈ 130px od vrchu päty */
+  font-family: var(--font-h);
+  font-weight: 800;
+  font-size: 80px;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: #FFF;
+}
+.footer__note {
+  left: 0;
+  top: 162px;                /* baseline ≈ 174px */
+  font-family: var(--font-m);
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8A8A8A;
+}
+.footer__cta {
+  left: 0;
+  top: 210px;
+  width: 300px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFF;
+  color: #000;
+  font-family: var(--font-m);
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.footer__links {
+  right: 0;
+  top: 79px;                 /* prvý baseline ≈ 90px, krok 34px */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+.footer__links a {
+  font-family: var(--font-m);
+  font-size: 14px;
+  letter-spacing: 2px;
+  line-height: 34px;
+  text-transform: uppercase;
+  color: #FFF;
+}
+.footer__copy {
+  right: 0;
+  top: 190px;                /* baseline ≈ 200px */
+  font-family: var(--font-m);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666;
+}
+
+/* =========================================================
+   9. MENU (overlay panel)
+   ========================================================= */
+.menu {
+  position: fixed; inset: 0;
+  z-index: 100;
+  visibility: hidden;
+}
+.menu.is-open { visibility: visible; }
+.menu__scrim {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,.55);
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.menu.is-open .menu__scrim { opacity: 1; }
+.menu__panel {
+  position: absolute; top: 0; left: 0; bottom: 0;
+  width: 420px; max-width: 85%;
+  background: var(--black);
+  color: var(--white);
+  padding: 40px 80px;
+  transform: translateX(-100%);
+  transition: transform .3s ease;
+  display: flex; flex-direction: column;
+}
+.menu.is-open .menu__panel { transform: translateX(0); }
+.menu__close {
+  display: inline-flex; align-items: center; gap: 16px;
+  font-family: var(--font-m); font-size: 13px; letter-spacing: 2px;
+  color: var(--f-sub); text-transform: uppercase;
+  margin-bottom: 120px;
+}
+.menu__close svg { display: block; }
+.menu__nav { display: flex; flex-direction: column; gap: 26px; }
+.menu__nav a {
+  font-family: var(--font-h); font-weight: 800;
+  font-size: 44px; letter-spacing: -1px; line-height: 1;
+  text-transform: uppercase;
+}
+.menu__collection { display: flex; align-items: baseline; gap: 16px; }
+.menu__num { font-family: var(--font-m); font-size: 13px; color: var(--f-label); }
+.menu__tags {
+  font-family: var(--font-m); font-size: 12px; letter-spacing: 3px;
+  color: var(--f-label); text-transform: uppercase; margin-top: 10px;
+}
+.menu__foot { margin-top: auto; padding-top: 40px; border-top: 1px solid #333; }
+.menu__foot a { font-family: var(--font-m); font-size: 14px; letter-spacing: 2px; }
+.menu__foot p { font-family: var(--font-m); font-size: 12px; letter-spacing: 2px; color: var(--f-label); margin: 8px 0 0; }
+
+/* =========================================================
+   10. STRÁNKA VECI (kus)
+   ========================================================= */
+.product {
+  display: grid;
+  grid-template-columns: 740px 1fr;
+  gap: 60px;
+  padding-top: 62px;
+  align-items: start;
+}
+.gallery__main {
+  position: relative;
+  aspect-ratio: 740 / 925;
+  background: var(--ph);
+  overflow: hidden;
+}
+.gallery__main img { width: 100%; height: 100%; object-fit: cover; }
+.gallery__thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 176px);
+  gap: 12px;
+  margin-top: 12px;
+}
+.thumb {
+  aspect-ratio: 176 / 220;
+  background: var(--ph);
+  overflow: hidden;
+  border: 3px solid transparent;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb.is-active { border-color: var(--black); }
+
+.info { position: sticky; top: 24px; }
+.info__crumbs {
+  font-family: var(--font-m); font-size: 13px; letter-spacing: 3px;
+  color: var(--grey); text-transform: uppercase;
+}
+.info__title {
+  font-family: var(--font-h); font-weight: 800;
+  font-size: 60px; line-height: 1; letter-spacing: -2px;
+  text-transform: uppercase;
+  margin: 30px 0 0;
+}
+.info__row {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-top: 28px;
+}
+.info__lot { font-family: var(--font-m); font-size: 14px; letter-spacing: 3px; color: var(--grey); }
+.info__price { font-family: var(--font-h); font-weight: 800; font-size: 42px; letter-spacing: -1px; }
+.info__rule { border: 0; border-top: 1px solid var(--line); margin: 16px 0 28px; }
+.info__desc { color: #2A2A2A; font-size: 18px; line-height: 1.55; max-width: 480px; }
+
+.buy { margin-top: 34px; }
+.buy__btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; max-width: 480px; height: 70px;
+  background: var(--black); color: var(--white);
+  font-family: var(--font-m); font-size: 14px; letter-spacing: 3px; text-transform: uppercase;
+}
+.buy__hint {
+  font-family: var(--font-m); font-size: 12px; letter-spacing: 2px;
+  color: var(--grey); text-transform: uppercase; text-align: center;
+  max-width: 480px; margin: 18px 0 0;
+}
+
+.miery { margin-top: 56px; max-width: 480px; }
+.miery__label { font-family: var(--font-m); font-size: 13px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; }
+.miery__rule { border: 0; border-top: 1px solid var(--line); margin: 16px 0 6px; }
+.miery__row {
+  display: flex; justify-content: space-between;
+  font-family: var(--font-m); font-size: 15px;
+  padding: 16px 0; border-bottom: 1px solid var(--hair);
+  text-transform: uppercase;
+}
+.miery__row dt { margin: 0; }
+.miery__row dd { margin: 0; }
+.miery__link {
+  display: inline-block; margin-top: 30px;
+  font-family: var(--font-m); font-size: 14px; letter-spacing: 2px; text-transform: uppercase;
+}
+.miery__link + p { font-family: var(--font-m); font-size: 13px; color: var(--grey); margin: 8px 0 0; }
+
+/* ďalšie kusy */
+.more { margin-top: 120px; }
+.more__head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-top: 1px solid var(--line); padding-top: 56px;
+}
+.more__title { font-family: var(--font-h); font-weight: 800; font-size: 30px; letter-spacing: -1px; text-transform: uppercase; }
+.more__link { font-family: var(--font-m); font-size: 13px; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; }
+.more .grid { grid-template-columns: repeat(3, 1fr); padding-top: 40px; }
+.more .card__media { aspect-ratio: 405 / 440; }
+
+/* mobilná lišta kúpy — skrytá na desktope */
+.buybar { display: none; }
+
+/* =========================================================
+   11. AKO MERAŤ
+   ========================================================= */
+.page-head { padding-top: 92px; }
+.page-head__kick { font-family: var(--font-m); font-size: 13px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; }
+.page-head__title {
+  font-family: var(--font-h); font-weight: 800;
+  font-size: 80px; line-height: 1; letter-spacing: -2px;
+  text-transform: uppercase; margin: 22px 0 0;
+}
+.page-head__sub { font-family: var(--font-m); font-size: 13px; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; margin: 16px 0 0; }
+
+.tabs { display: flex; gap: 32px; margin: 40px 0 0; border-bottom: 1px solid var(--line); }
+.tab {
+  font-family: var(--font-h); font-weight: 800; font-size: 22px; letter-spacing: -0.5px;
+  text-transform: uppercase; color: var(--grey-2);
+  padding-bottom: 14px; border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.tab[aria-selected="true"] { color: var(--black); border-bottom-color: var(--black); }
+
+.measure {
+  display: grid; grid-template-columns: 480px 1fr; gap: 80px;
+  padding-top: 56px;
+}
+.measure[hidden] { display: none; }
+.measure__fig svg { width: 100%; height: auto; }
+.measure__list dt { font-family: var(--font-m); font-size: 15px; text-transform: uppercase; }
+.measure__list .row {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 18px 0; border-bottom: 1px solid var(--hair);
+}
+.measure__list .hint { font-family: var(--font-m); font-size: 12px; letter-spacing: 1px; color: var(--grey); text-transform: uppercase; }
+
+/* =========================================================
+   12. O ZNAČKE
+   ========================================================= */
+.about__lead { padding-top: 92px; }
+.about__kick { font-family: var(--font-m); font-size: 13px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; }
+.about__title {
+  font-family: var(--font-h); font-weight: 800;
+  font-size: 80px; line-height: 1.05; letter-spacing: -2px;
+  text-transform: uppercase; margin: 30px 0 0;
+}
+.about__intro { max-width: 900px; font-size: 18px; color: #2A2A2A; margin: 34px 0 0; line-height: 1.6; }
+.about__rule { border: 0; border-top: 1px solid var(--line); margin: 60px 0 0; }
+
+.steps { padding-top: 42px; }
+.steps__kick { font-family: var(--font-m); font-size: 13px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; }
+.steps__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding-top: 32px; }
+.step__num { font-family: var(--font-m); font-size: 14px; letter-spacing: 3px; }
+.step__name { font-family: var(--font-h); font-weight: 800; font-size: 30px; letter-spacing: -1px; text-transform: uppercase; margin: 20px 0 12px; }
+.step__text { font-size: 17px; color: #2A2A2A; line-height: 1.5; }
+
+.shots { display: grid; grid-template-columns: 626px 300px 300px; gap: 28px; padding-top: 70px; }
+.shot {
+  background: var(--ph);
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 626 / 440; text-align: center; padding: 20px;
+}
+.shots .shot:nth-child(2), .shots .shot:nth-child(3) { aspect-ratio: 300 / 440; }
+.shot span { font-family: var(--font-m); font-size: 12px; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; line-height: 1.8; }
+
+.figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; padding-top: 80px; }
+.figure__big { font-family: var(--font-h); font-weight: 800; font-size: 52px; letter-spacing: -1px; }
+.figure__cap { font-family: var(--font-m); font-size: 12px; letter-spacing: 2px; color: var(--grey); text-transform: uppercase; margin-top: 10px; }
+
+/* =========================================================
+   13. PRÍSTUPNOSŤ
+   ========================================================= */
+.prose { max-width: 65ch; padding-top: 92px; }
+.prose h1 { font-family: var(--font-h); font-weight: 800; font-size: 56px; letter-spacing: -2px; text-transform: uppercase; line-height: 1; margin: 0 0 8px; }
+.prose h2 { font-family: var(--font-h); font-weight: 800; font-size: 22px; letter-spacing: -0.5px; text-transform: uppercase; margin: 48px 0 12px; }
+.prose p { font-size: 18px; line-height: 1.6; color: #1A1A1A; }
+.prose .kick { font-family: var(--font-m); font-size: 13px; letter-spacing: 3px; color: var(--grey); text-transform: uppercase; margin-bottom: 24px; }
+
+/* =========================================================
+   14. MOBIL
+   ========================================================= */
+@media (max-width: 900px) {
+  :root { --pad: 24px; --gap: 16px; }
+
+  .header { height: 88px; grid-template-columns: 1fr auto 1fr; }
+  .header__menu span.label { display: none; }
+  .header__logo { font-size: 30px; letter-spacing: 6px; }
+  .header__ig { font-size: 11px; }
+  .burger { width: 22px; height: 16px; gap: 5px; }
+  .burger span { width: 22px; }
+  .burger span:nth-child(3) { width: 14px; }
+
+  .marquee__track span { font-size: 12px; letter-spacing: 3px; }
+
+  .meta { padding-top: 40px; font-size: 12px; letter-spacing: 2px; flex-wrap: wrap; gap: 6px; }
+  .meta__slogan { display: none; }
+
+  .filters { gap: 20px; padding-top: 32px; flex-wrap: wrap; }
+  .filter { font-size: 17px; }
+  .filters__sort { display: none; }
+
+  .grid { grid-template-columns: 1fr; gap: 44px; padding-top: 36px; }
+  .card__media { aspect-ratio: 4 / 5; }
+  .card__foot { margin-top: 20px; }
+  .card__name { font-size: 22px; }
+  .card__price { font-size: 16px; }
+
+  /* footer — jeden stĺpec, logo nižšie */
+  .footer { height: 620px; padding: 0 24px; margin-top: 80px; }
+  .footer__logo { top: 300px; }
+  .footer__logo text { stroke-width: 2px; }
+
+  .footer__content { position: static; padding-top: 60px; }
+  .footer__content > * { position: static; }
+  .footer__h { font-size: 48px; letter-spacing: -1px; margin-bottom: 18px; }
+  .footer__note { margin-bottom: 26px; }
+  .footer__cta { width: 100%; margin-bottom: 30px; }
+  .footer__links { align-items: flex-start; text-align: left; margin-bottom: 16px; }
+  .footer__copy { }
+
+  .menu__panel { width: 80%; max-width: none; padding: 28px 28px; }
+  .menu__close { margin-bottom: 60px; }
+  .menu__nav a { font-size: 40px; }
+
+  /* produkt */
+  .product { grid-template-columns: 1fr; gap: 24px; padding-top: 0; }
+  .gallery {
+    width: 100vw; margin-left: calc(-1 * var(--pad));
+  }
+  .gallery__main { aspect-ratio: 390 / 480; }
+  .gallery__scroll {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .gallery__scroll::-webkit-scrollbar { display: none; }
+  .gallery__scroll .gallery__main { flex: 0 0 100%; scroll-snap-align: center; }
+  .gallery__counter {
+    position: absolute; right: 16px; bottom: 16px;
+    background: rgba(0,0,0,.7); color: #fff;
+    font-family: var(--font-m); font-size: 12px; letter-spacing: 2px;
+    padding: 6px 12px; z-index: 3;
+  }
+  .gallery__thumbs { display: none; }
+
+  .info { position: static; }
+  .info__title { font-size: 40px; margin-top: 12px; }
+  .info__price { font-size: 26px; }
+  .info__desc { font-size: 15px; }
+
+  /* skrytá inline kúpa, namiesto nej lepkavá lišta */
+  .buy { display: none; }
+  .buybar {
+    display: flex; align-items: center; gap: 16px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    background: var(--white); border-top: 1px solid var(--ph);
+    padding: 16px var(--pad); padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+  .buybar__price { font-family: var(--font-h); font-weight: 800; font-size: 22px; letter-spacing: -1px; white-space: nowrap; }
+  .buybar__btn {
+    flex: 1; height: 52px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--black); color: var(--white);
+    font-family: var(--font-m); font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+  }
+  body.has-buybar { padding-bottom: 96px; }
+
+  .miery, .info__desc { max-width: none; }
+  .more { margin-top: 72px; }
+  .more .grid { grid-template-columns: 1fr; }
+  .more .card__media { aspect-ratio: 4 / 5; }
+
+  /* ako merať */
+  .page-head { padding-top: 44px; }
+  .page-head__title { font-size: 44px; }
+  .measure { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; }
+  .measure__fig { max-width: 340px; margin: 0 auto; }
+
+  /* o značke */
+  .about__lead { padding-top: 44px; }
+  .about__title { font-size: 40px; }
+  .steps__grid { grid-template-columns: 1fr; gap: 32px; }
+  .shots { grid-template-columns: 1fr; }
+  .shots .shot, .shots .shot:nth-child(2), .shots .shot:nth-child(3) { aspect-ratio: 3 / 2; }
+  .figures { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .figure__big { font-size: 40px; }
+
+  .prose { padding-top: 44px; }
+  .prose h1 { font-size: 38px; }
+}
+
+/* =========================================================
+   15. REDUCED MOTION
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; }
+  .menu__scrim, .menu__panel { transition: none; }
+  * { scroll-behavior: auto !important; }
+}

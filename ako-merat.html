@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ako merať — BHaY</title>
+  <meta name="description" content="Ako si zmerať kus, ktorý ti sedí. Spodok aj vrch. Polož naplocho, nenaťahuj.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ako merať — BHaY">
+  <meta property="og:description" content="Ako si zmerať kus, ktorý ti sedí. Spodok aj vrch.">
+  <meta property="og:image" content="images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32'/><text x='16' y='23' font-family='Arial' font-weight='800' font-size='16' fill='%23fff' text-anchor='middle'>B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gar { fill:#F0F0F0; stroke:#000; stroke-width:2; }
+    .det { stroke:#000; stroke-width:1; }
+    .ar  { stroke:#000; stroke-width:1.5; marker-start:url(#a1); marker-end:url(#a2); }
+    .num { font-family: var(--font-m); font-size:11px; fill:#FFF; }
+  </style>
+</head>
+<body data-page="ako-merat">
+  <div id="site-header"></div>
+
+  <main>
+    <div class="wrap">
+      <div class="page-head">
+        <p class="page-head__kick">AKO MERAŤ</p>
+        <h1 class="page-head__title">AKO MERAŤ</h1>
+        <p class="page-head__sub">POLOŽ KUS NAPLOCHO. NENAŤAHUJ. ČÍSLA SEDIA S TABUĽKOU NA KARTE KUSU.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Typ kusu">
+        <button class="tab" role="tab" data-tab="m-spodok" aria-selected="true">SPODOK</button>
+        <button class="tab" role="tab" data-tab="m-vrch" aria-selected="false">VRCH</button>
+      </div>
+
+      <!-- ===== SPODOK ===== -->
+      <section class="measure" id="m-spodok" role="tabpanel">
+        <div class="measure__fig">
+          <svg viewBox="0 40 340 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma merania nohavíc">
+            <defs>
+              <marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                <path d="M6,1 L1,4 L6,7" fill="none" stroke="#000" stroke-width="1.2"/></marker>
+              <marker id="a2" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto">
+                <path d="M2,1 L7,4 L2,7" fill="none" stroke="#000" stroke-width="1.2"/></marker>
+            </defs>
+            <path class="gar" d="M100,210 H290 L296,640 H216 L195,430 L174,640 H94 Z"/>
+            <line class="det" x1="100" y1="252" x2="290" y2="252"/>
+            <line class="det" x1="195" y1="252" x2="195" y2="300"/>
+            <line class="ar" x1="100" y1="230" x2="290" y2="230"/>
+            <circle cx="60" cy="230" r="11"/><text class="num" x="60" y="234" text-anchor="middle">1</text>
+            <line class="ar" x1="98" y1="340" x2="292" y2="340"/>
+            <circle cx="60" cy="340" r="11"/><text class="num" x="60" y="344" text-anchor="middle">2</text>
+            <line class="ar" x1="150" y1="430" x2="150" y2="210"/>
+            <circle cx="150" cy="470" r="11"/><text class="num" x="150" y="474" text-anchor="middle">3</text>
+            <line class="ar" x1="240" y1="440" x2="248" y2="640"/>
+            <circle cx="330" cy="540" r="11"/><text class="num" x="330" y="544" text-anchor="middle">4</text>
+            <line class="det" x1="260" y1="540" x2="318" y2="540" stroke-dasharray="2 3"/>
+            <line class="ar" x1="216" y1="662" x2="296" y2="662"/>
+            <circle cx="330" cy="662" r="11"/><text class="num" x="330" y="666" text-anchor="middle">5</text>
+          </svg>
+        </div>
+        <dl class="measure__list">
+          <div class="row"><dt>1 · PÁS</dt><span class="hint">ZAPNI, ZMERAJ, ×2</span></div>
+          <div class="row"><dt>2 · BOKY</dt><span class="hint">NAJŠIRŠIE MIESTO, ×2</span></div>
+          <div class="row"><dt>3 · SED</dt><span class="hint">ROZKROK → VRCH PÁSU</span></div>
+          <div class="row"><dt>4 · VNÚTORNÁ DĹŽKA</dt><span class="hint">ROZKROK → LEM</span></div>
+          <div class="row"><dt>5 · ŠÍRKA NOHAVICE</dt><span class="hint">LEM, ×2</span></div>
+        </dl>
+      </section>
+
+      <!-- ===== VRCH ===== -->
+      <section class="measure" id="m-vrch" role="tabpanel" hidden>
+        <div class="measure__fig">
+          <svg viewBox="60 190 300 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma merania trička">
+            <defs>
+              <marker id="b1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                <path d="M6,1 L1,4 L6,7" fill="none" stroke="#000" stroke-width="1.2"/></marker>
+              <marker id="b2" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto">
+                <path d="M2,1 L7,4 L2,7" fill="none" stroke="#000" stroke-width="1.2"/></marker>
+            </defs>
+            <path class="gar" d="M130,230 H260 L318,290 L286,332 L266,312 L264,600 H126 L124,312 L104,332 L72,290 Z"/>
+            <path class="det" d="M168,230 q27,26 54,0" fill="none"/>
+            <line style="stroke:#000;stroke-width:1.5;marker-start:url(#b1);marker-end:url(#b2)" x1="130" y1="212" x2="260" y2="212"/>
+            <circle cx="90" cy="212" r="11"/><text class="num" x="90" y="216" text-anchor="middle">1</text>
+            <line style="stroke:#000;stroke-width:1.5;marker-start:url(#b1);marker-end:url(#b2)" x1="126" y1="352" x2="264" y2="352"/>
+            <circle cx="90" cy="352" r="11"/><text class="num" x="90" y="356" text-anchor="middle">2</text>
+            <line style="stroke:#000;stroke-width:1.5;marker-start:url(#b1);marker-end:url(#b2)" x1="300" y1="232" x2="300" y2="600"/>
+            <circle cx="336" cy="416" r="11"/><text class="num" x="336" y="420" text-anchor="middle">3</text>
+            <line style="stroke:#000;stroke-width:1.5;marker-start:url(#b1);marker-end:url(#b2)" x1="264" y1="238" x2="304" y2="300"/>
+            <circle cx="286" cy="204" r="11"/><text class="num" x="286" y="208" text-anchor="middle">4</text>
+          </svg>
+        </div>
+        <dl class="measure__list">
+          <div class="row"><dt>1 · RAMENÁ</dt><span class="hint">ŠEV → ŠEV</span></div>
+          <div class="row"><dt>2 · HRUDNÍK</dt><span class="hint">POD PAZUCHAMI, ×2</span></div>
+          <div class="row"><dt>3 · DĹŽKA</dt><span class="hint">RAMENO → LEM</span></div>
+          <div class="row"><dt>4 · RUKÁV</dt><span class="hint">RAMENO → MANŽETA</span></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-menu"></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
