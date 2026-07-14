@@ -1,38 +1,46 @@
-# BHaY — папка сдачи
+# BHaY
 
-## Что внутри
+Statická stránka nezávislej odevnej značky **BHaY**. Jeden človek ručne prerába
+každý kus — custom denim, ručná potlač, maľované tenisky — takže **každý kus
+existuje iba raz**. Stránka nemá košík ani platbu: ukáže kusy a ich miery,
+objednávka prebehne cez Instagram DM.
 
-- `BHAY-SPEC.md` — ТЗ. Это главный файл, его скармливаешь Claude Code.
-- `mockups/` — утверждённые макеты, источник правды по вёрстке.
-- `logo/` — временный текстовый логотип (плейсхолдер, будет заменён).
+Jazyk rozhrania: slovenčina.
 
-## Макеты
+**Live:** https://mqqikq.github.io/bhay/
 
-| Файл | Что это |
-|---|---|
-| `01-desktop-home.svg` | Главная = каталог. Шапка, бегущая строка, фильтры, сетка 3 кол., чёрный футер |
-| `02-desktop-product.svg` | Страница вещи: большое фото + превьюшки, липкая правая колонка, «Ďalšie kusy» |
-| `03-desktop-about.svg` | O značke: про работу. Серые блоки = фото, которых пока нет |
-| `04-desktop-menu.svg` | Меню по бургеру: чёрная панель 420px поверх затемнения |
-| `05-mobile-home.svg` | Мобильная главная. **Утверждён вариант C** (бегущая строка под лого) |
-| `06-mobile-menu.svg` | Мобильное меню. **Утверждён чёрный вариант**, панель 80% |
-| `07-mobile-product.svg` | Мобильная вещь: свайп-галерея, кнопка приклеена к низу. Два типа: POSLEDNÝ KUS / NA OBJEDNÁVKU |
-| `08-how-to-measure.svg` | Ako merať: схемы обмера низа и верха |
+## Stack
 
-## Как запускать сборку
+- Čisté HTML + CSS + JS, bez frameworkov, bez build kroku.
+- Karty kusov sa renderujú na klientovi z `data/items.json`.
+- Hosting: GitHub Pages.
 
-Открыть папку в Claude Code и дать примерно такой запрос:
+## Stránky
 
-> Прочитай BHAY-SPEC.md и макеты в mockups/. Собери статический сайт
-> по разделу «Порядок сборки»: HTML + CSS + JS без фреймворков, карточки
-> рендерятся из data/items.json. Начни с пунктов 1–4, покажи результат.
+- `/` — domov / katalóg (mriežka + filtre)
+- `kus.html#<lot>` — detail kusu (galéria, miery, tlačidlo na objednávku)
+- `ako-merat.html` — ako merať
+- `o-znacke.html` — o značke
+- `pristupnost.html` — prístupnosť
 
-Дальше по шагам: страница вещи → ako-merat → o-znacke → Decap CMS.
+## Štruktúra
 
-## Важное
+```
+index.html, kus.html, …     stránky
+css/style.css               dizajnový systém + responzivita
+js/app.js                   spoločná hlavička/menu/päta + logika stránok
+data/items.json             zdroj pravdy pre katalóg
+images/                     fotky (images/lot-0X/…)
+tools/new-item.html         lokálny formulár na pridanie kusu
+static/admin/               Decap CMS (voliteľné)
+```
 
-- Цифры мерок, цены и часы работы в макетах **выдуманы** — заменить на реальные.
-- Фото в макетах подтягиваются со старого сайта по прямым ссылкам.
-  В проде картинки переименовать: `images/lot-01/1.jpg` (без пробелов).
-- Логотип — плейсхолдер. Когда будет настоящий: чёрный в шапку и меню,
-  белый контурный — в футер.
+## Lokálny náhľad
+
+Ľubovoľný statický server, napr.:
+
+```
+npx serve .
+```
+
+Pridávanie kusov a nasadenie: pozri `DEPLOY.md`.
